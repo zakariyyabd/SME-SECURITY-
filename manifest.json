@@ -1,0 +1,16 @@
+{
+  "name": "DEPOT SME AGADIR",
+  "short_name": "DEPOT SME",
+  "description": "Système de Gestion des Dossiers des Travailleurs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8fc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
